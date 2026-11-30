@@ -1,6 +1,6 @@
 export const storageKey = 'bitacora-de-muelle:v1';
 export const transferFormat = 'bitacora-de-muelle/turno';
-export const rowsPerSheet = 26;
+export const rowsPerSheet = 30;
 export const maxSheetRows = 2600;
 export const newId = () => crypto.randomUUID();
 export const timestamp = () => new Date().toISOString();
